@@ -8,7 +8,7 @@ compatibility_date = "2024-11-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "goservices-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"   # printed by `wrangler d1 create goservices-db`
+database_id = "0af39e60-8f8e-4263-b624-6f409f3d02ef"   # printed by `wrangler d1 create goservices-db`
 migrations_dir = "migrations"
 
 [vars]
